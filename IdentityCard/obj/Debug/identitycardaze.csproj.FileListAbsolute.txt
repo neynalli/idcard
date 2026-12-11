@@ -1,0 +1,9 @@
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\bin\Debug\identitycardaze.exe.config
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\bin\Debug\identitycardaze.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\bin\Debug\identitycardaze.pdb
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.csproj.AssemblyReference.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.Form1.resources
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.csproj.GenerateResource.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.csproj.CoreCompileInputs.cache
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.exe
+C:\Users\ewez\OneDrive\Desktop\nezrinamin\IdentityCard-main\IdentityCard-main\IdentityCard\obj\Debug\identitycardaze.pdb
